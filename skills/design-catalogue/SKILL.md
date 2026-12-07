@@ -73,6 +73,7 @@ instead of scrolling the full index below:
 | [`brand-design-md`](../brand-design-md/SKILL.md) | Looks up DESIGN.md specs for well-known brands (Stripe, Linear, Apple…) from getdesign.md at runtime |
 | [`ai-graphic-design-skill`](../ai-graphic-design-skill/SKILL.md) | Maps 15 AI tools to design scenarios + 2025-26 Creative Director roadmap |
 | [`logo-designer-skill`](../logo-designer-skill/SKILL.md) | Brand interview → 3-5 SVG concepts → PNG export 16px–2048px |
+| [`logo-to-stickers`](../logo-to-stickers/SKILL.md) | Logo or brand mark → consistent die-cut sticker set with transparent backgrounds |
 | [`design-for-ai`](../design-for-ai/SKILL.md) | Four-stage workflow (research → plan → mock → build) with seeded design DNA and dual-blind review |
 | [`styleseed`](../styleseed/SKILL.md) | Design method engine: setup, build, review, scoring, tokens, a11y, copy; brand skins + score-then-fix gate |
 | [`awesome-design-skills`](../awesome-design-skills/SKILL.md) | 67-style aesthetic registry: glassmorphism, brutalism, bento, editorial, riso… |
@@ -81,6 +82,7 @@ instead of scrolling the full index below:
 | [`localization-design`](../localization-design/SKILL.md) | RTL mirroring, per-language text expansion, non-Latin type, cultural color/icon traps |
 | [`design-system-governance`](../design-system-governance/SKILL.md) | Ownership models, contribution lifecycle, semver contract, deprecation policy |
 | [`agentic-design-systems`](../agentic-design-systems/SKILL.md) | Scaffold or audit a component library for AI agents: machine-readable props, variants, relationships, anti-patterns |
+| [`ai-component-metadata`](../ai-component-metadata/SKILL.md) | Per-component metadata for agents: props, variants, states, use cases, anti-patterns |
 
 ### Motion & Animation
 
@@ -387,6 +389,8 @@ instead of scrolling the full index below:
 | "extract tokens website", "reverse-engineer CSS" | `extract-design-system` |
 | "Figma design system build", "variable bindings" | `work-with-design-systems` |
 | "AI-readable design system", "component metadata for agents", "agentic design system" | `agentic-design-systems` |
+| "AI component metadata", "metadata for AI-ready components" | `ai-component-metadata` |
+| "logo to stickers", "brand sticker set", "die-cut sticker" | `logo-to-stickers` |
 | "React Native animations", "Reanimated", "Gesture Handler" | `software-mansion-skills` |
 | "Expo", "EAS Build", "Expo Router" | `expo-skills` |
 | "React Native profiling", "Turbo Modules", "brownfield" | `callstack-agent-skills` |

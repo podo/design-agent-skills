@@ -49,6 +49,7 @@ Activate when the user:
 | [`brand-design-md`](../brand-design-md/SKILL.md) | Looks up DESIGN.md specs for well-known brands (Stripe, Linear, Apple…) from getdesign.md at runtime |
 | [`ai-graphic-design-skill`](../ai-graphic-design-skill/SKILL.md) | Maps 15 AI tools to design scenarios + 2025-26 Creative Director roadmap |
 | [`logo-designer-skill`](../logo-designer-skill/SKILL.md) | Brand interview → 3-5 SVG concepts → PNG export 16px–2048px |
+| [`logo-to-stickers`](../logo-to-stickers/SKILL.md) | Logo or brand mark → consistent die-cut sticker set with transparent backgrounds |
 | [`design-for-ai`](../design-for-ai/SKILL.md) | Four-stage workflow (research → plan → mock → build) with seeded design DNA and dual-blind review |
 | [`superdesign-skill`](../superdesign-skill/SKILL.md) | Hosted infinite-canvas design agent for UI, decks and graphics; branchable drafts (needs @superdesign/cli + account) |
 | [`styleseed`](../styleseed/SKILL.md) | Design method engine: setup, build, review, scoring, tokens, a11y, copy; brand skins + score-then-fix gate |
@@ -58,6 +59,7 @@ Activate when the user:
 | [`localization-design`](../localization-design/SKILL.md) | RTL mirroring, per-language text expansion, non-Latin type, cultural color/icon traps |
 | [`design-system-governance`](../design-system-governance/SKILL.md) | Ownership models, contribution lifecycle, semver contract, deprecation policy |
 | [`agentic-design-systems`](../agentic-design-systems/SKILL.md) | Scaffold or audit a component library for AI agents: machine-readable props, variants, relationships, anti-patterns |
+| [`ai-component-metadata`](../ai-component-metadata/SKILL.md) | Per-component metadata for agents: props, variants, states, use cases, anti-patterns |
 
 ## Color, Typography & Components
 
