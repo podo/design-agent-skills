@@ -2,3 +2,6 @@
 **/.DS_Store
 docs/
 node_modules/
+
+# npm install artefacts (this repo ships no lockfile)
+package-lock.json
