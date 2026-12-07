@@ -11,7 +11,7 @@ triggers:
   - "Tailwind anti-patterns"
 das:
   category: accessibility-quality
-  upstream: "https://github.com/ibelick/ui-skills"
+  upstream: "https://github.com/ibelick/skills"
   upstream_path: "skills/baseline-ui/SKILL.md"
   version: latest
   install: true
@@ -19,7 +19,7 @@ das:
 
 # baseline-ui
 
-> Catalogue stub — full skill: [ibelick/ui-skills](https://github.com/ibelick/ui-skills)
+> Catalogue stub — full skill: [ibelick/skills](https://github.com/ibelick/skills)
 
 <!-- das:install:start — generated from stub.yaml by `npm run generate`; edit stub.yaml, not this block -->
 ## Decision tree

@@ -69,7 +69,7 @@ das:
 - Start with `expo-overview`: it is the router for any Expo or EAS request that does not name a specific tool.
 - Framework skills: `expo-project-structure`, `expo-router`, `expo-animation`, `expo-native-ui`, `expo-design-system`, `expo-ui`, `expo-data-fetching`, `expo-dom`, `expo-web-to-native`, `expo-module`, `expo-brownfield`, `expo-dev-client`, `expo-examples`, `expo-app-clip`, `expo-upgrade`
 - Services skills (paid EAS features): `eas-app-stores`, `eas-hosting`, `eas-workflows`, `eas-observe`, `eas-update`, `eas-update-insights`, `eas-simulator`
-- Also installed: `expo-skill-feedback` (feedback submission and opt-in usage telemetry, off by default) and `expo-migrate-module` (experimental: Swift Expo modules from the 1.0 definition DSL to the 2.0 macro API)
+- Also installed: `expo-mascot` (customizable 2D mascot: concept sheet, transparent base image, Rive rig and outfit slots) and `expo-migrate-module` (experimental: Swift Expo modules from the 1.0 definition DSL to the 2.0 macro API)
 - Trigger phrases: "Expo", "EAS", "Expo Router", "Expo SDK", "EAS Build", "EAS Submit"
 
 ## What it does
