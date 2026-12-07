@@ -9,7 +9,7 @@ install_claude:
   - /plugin marketplace add raintree-technology/hig-doctor
   - /plugin install apple-hig-skills@apple-hig-skills
 license: MIT (tooling; Apple reference content is attributed, see upstream THIRD_PARTY_NOTICES.md)
-note: "verified 2026-10-21; upstream repo was renamed raintree-technology/apple-hig-skills -> raintree-technology/hig-doctor (GitHub redirects the old URL). The hig-doctor stub now installs only the hig-doctor-audit skill from the same repo (plugin/skills, invisible to a plain npx skills add), so the two no longer overlap. Plugin route checked against .claude-plugin/marketplace.json only (marketplace apple-hig-skills, plugin apple-hig-skills, bundling the 14 reference skills), not run"
+note: "verified 2026-12-07; upstream repo was renamed raintree-technology/apple-hig-skills -> raintree-technology/hig-doctor (GitHub redirects the old URL). Upstream now ships these 14 reference skills only; the former hig-doctor-audit skill was removed (the audit is the npx hig-doctor CLI and hig-mcp server), so the hig-doctor stub was deleted as dead. Plugin route checked against .claude-plugin/marketplace.json only (marketplace apple-hig-skills, plugin apple-hig-skills, bundling the 14 reference skills), not run"
 installed_as:
   - hig-foundations
   - hig-platforms

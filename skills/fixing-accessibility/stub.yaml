@@ -2,10 +2,10 @@ type: package
 tier: community
 category: accessibility-quality
 rank: 1
-upstream: https://github.com/ibelick/ui-skills
+upstream: https://github.com/ibelick/skills
 upstream_path: skills/fixing-accessibility/SKILL.md
 version: latest
-install_default: npx skills add ibelick/ui-skills --skill fixing-accessibility
+install_default: npx skills add ibelick/skills --skill fixing-accessibility
 license: MIT
-note: "verified 2026-10-21; single skill out of the ibelick/ui-skills collection, targeted with --skill so only this directory lands"
+note: "verified 2026-12-07; single skill out of the ibelick/skills collection (upstream moved from ibelick/ui-skills, now a website), targeted with --skill so only this directory lands"
 installed_as: fixing-accessibility

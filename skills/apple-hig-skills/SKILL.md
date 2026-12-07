@@ -91,6 +91,6 @@ Apple's Human Interface Guidelines encoded as structured agent skills. Covers ev
 
 ## When NOT to use
 
-- Source-code compliance scans and CI gates — use the `hig-doctor` stub, which installs upstream's `hig-doctor-audit` skill from the same repository (the audit CLI and MCP server live there too)
+- Source-code compliance scans and CI gates — upstream ships these as the `hig-doctor` CLI (`npx hig-doctor .`), not as an installable skill
 - SwiftUI implementation patterns rather than HIG guidance — use `swiftui-design-skill` or `swiftui-patterns`
 - Material Design or cross-platform guidelines — use `material-3-skill` or `platform-design-skills`

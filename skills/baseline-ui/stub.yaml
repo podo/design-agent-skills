@@ -2,10 +2,10 @@ type: skill
 tier: community
 category: accessibility-quality
 rank: 2
-upstream: https://github.com/ibelick/ui-skills
+upstream: https://github.com/ibelick/skills
 upstream_path: skills/baseline-ui/SKILL.md
 version: latest
-install_default: npx skills add ibelick/ui-skills --skill baseline-ui
+install_default: npx skills add ibelick/skills --skill baseline-ui
 installed_as: baseline-ui
 license: MIT
-note: "verified 2026-10-21; type changed package -> skill (single --skill install); the same repo also holds fixing-accessibility, fixing-motion-performance, improve-ui and others"
+note: "verified 2026-12-07; upstream moved from ibelick/ui-skills (now an Astro website with no SKILL.md files) to ibelick/skills, which holds the actual skills under skills/*/SKILL.md. The same repo also holds fixing-accessibility, fixing-motion-performance, improve-ui and others"

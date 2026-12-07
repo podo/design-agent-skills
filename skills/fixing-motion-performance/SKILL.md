@@ -11,7 +11,7 @@ triggers:
   - "compositor properties"
 das:
   category: motion-animation
-  upstream: "https://github.com/ibelick/ui-skills"
+  upstream: "https://github.com/ibelick/skills"
   upstream_path: "skills/fixing-motion-performance/SKILL.md"
   version: latest
   install: true
@@ -19,7 +19,7 @@ das:
 
 # fixing-motion-performance
 
-> Catalogue stub — full skill: [ibelick/ui-skills](https://github.com/ibelick/ui-skills)
+> Catalogue stub — full skill: [ibelick/skills](https://github.com/ibelick/skills)
 
 <!-- das:install:start — generated from stub.yaml by `npm run generate`; edit stub.yaml, not this block -->
 ## Decision tree
@@ -38,12 +38,12 @@ das:
 
    **Global:**
    ```bash
-   npx skills add ibelick/ui-skills --skill fixing-motion-performance -g -y
+   npx skills add ibelick/skills --skill fixing-motion-performance -g -y
    ```
 
    **Project:**
    ```bash
-   npx skills add ibelick/ui-skills --skill fixing-motion-performance -y
+   npx skills add ibelick/skills --skill fixing-motion-performance -y
    ```
    > **Claude Code:** send a command as a chat message starting with `!` to run it without leaving the conversation.
 

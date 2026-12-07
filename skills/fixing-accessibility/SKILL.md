@@ -11,7 +11,7 @@ triggers:
   - "focus management"
 das:
   category: accessibility-quality
-  upstream: "https://github.com/ibelick/ui-skills"
+  upstream: "https://github.com/ibelick/skills"
   upstream_path: "skills/fixing-accessibility/SKILL.md"
   version: latest
   install: true
@@ -19,7 +19,7 @@ das:
 
 # fixing-accessibility
 
-> Catalogue stub — full skill: [ibelick/ui-skills](https://github.com/ibelick/ui-skills)
+> Catalogue stub — full skill: [ibelick/skills](https://github.com/ibelick/skills)
 
 <!-- das:install:start — generated from stub.yaml by `npm run generate`; edit stub.yaml, not this block -->
 ## Decision tree
@@ -38,12 +38,12 @@ das:
 
    **Global:**
    ```bash
-   npx skills add ibelick/ui-skills --skill fixing-accessibility -g -y
+   npx skills add ibelick/skills --skill fixing-accessibility -g -y
    ```
 
    **Project:**
    ```bash
-   npx skills add ibelick/ui-skills --skill fixing-accessibility -y
+   npx skills add ibelick/skills --skill fixing-accessibility -y
    ```
    > **Claude Code:** send a command as a chat message starting with `!` to run it without leaving the conversation.
 

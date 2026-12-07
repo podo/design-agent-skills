@@ -1,7 +1,7 @@
 # design-agent-skills
 
 A curated catalogue of design skills for Claude Code, Cursor, Codex, OpenCode, and 30+ other AI coding agents.
-165 skills covering UI craft, motion, Figma workflows, accessibility, data viz, presentations, PM tools, content design, and user research.
+164 skills covering UI craft, motion, Figma workflows, accessibility, data viz, presentations, PM tools, content design, and user research.
 Skills install on demand — the catalogue is a lightweight index, not a bulk download.
 
 ## Install
@@ -27,7 +27,7 @@ npx design-agent-skills
 │
 ◇  Which profile?
 │  ● Picks        20 skills  ★ best in class
-│  ○ Essentials   70 skills    full coverage
+│  ○ Essentials   69 skills    full coverage
 │  ○ All         109 skills    everything
 │  ○ Category →  pick a domain
 └
@@ -50,13 +50,13 @@ Auto-detects all installed agents (Claude Code, Cursor, Codex, OpenCode, Droid, 
 | Profile | Flag | Skills | Best for |
 |---------|------|--------|----------|
 | **Picks** ★ | `--picks` | 20 | One best-in-class per category. Start here. |
-| **Essentials** | `--essentials` | ~70 | Full coverage, no redundancy. |
-| **All** | `--all` | 109 | Everything except experimental. Add `--include-experimental` for those too. |
+| **Essentials** | `--essentials` | ~69 | Full coverage, no redundancy. |
+| **All** | `--all` | 108 | Everything except experimental. Add `--include-experimental` for those too. |
 
 ```bash
 npx design-agent-skills --picks -g          # 20 best-in-class skills, global
-npx design-agent-skills --essentials -g     # ~70 skills covering all categories
-npx design-agent-skills --all -g            # all 109 (default when no flag)
+npx design-agent-skills --essentials -g     # ~69 skills covering all categories
+npx design-agent-skills --all -g            # all 108 (default when no flag)
 npx design-agent-skills --all --include-experimental -g   # plus the experimental tier
 ```
 
@@ -103,7 +103,7 @@ The catalogue has two tiers:
 
 **Tier 1 — Routing layer** (6 domain catalogues): permanently owned by this repo. `skills update` always pulls the latest routing logic from here, regardless of what else is installed.
 
-**Tier 2 — Implementation pointers** (165 skills): lightweight entries that tell an agent what a skill does and how to fetch the full version. When an agent reads a pointer and needs the real skill, it runs:
+**Tier 2 — Implementation pointers** (164 skills): lightweight entries that tell an agent what a skill does and how to fetch the full version. When an agent reads a pointer and needs the real skill, it runs:
 
 ```bash
 # Global install:
@@ -218,7 +218,7 @@ Skills install from GitHub via `npx skills add`. Upstream repos don't publish ve
 
 **What we do instead:**
 
-- **Tier classification** — `official` (35), `community` (80), `experimental` (56) — experimental excluded by default
+- **Tier classification** — `official` (35), `community` (79), `experimental` (56) — experimental excluded by default
 - **Routing layer** — domain catalogues (Tier 1) are permanently owned here; your update path to them is always intact
 - **`skills update`** — re-fetches each skill from its current source; run regularly to stay current
 
@@ -304,7 +304,6 @@ Domain routers — activate when the user asks for a skill by domain. Route to t
 | [shadcn-ui](skills/shadcn-ui/SKILL.md) ★ | package | visual-components | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) |
 | [building-components](skills/building-components/SKILL.md) | skill | visual-components | [vercel/components.build](https://github.com/vercel/components.build) |
 | [google-fonts-skill](skills/google-fonts-skill/SKILL.md) | skill | visual-components | [sliday/google-fonts-skill](https://github.com/sliday/google-fonts-skill) |
-| [hig-doctor](skills/hig-doctor/SKILL.md) | skill | visual-components | [raintree-technology/hig-doctor](https://github.com/raintree-technology/hig-doctor) |
 | [liquid-glass-skill](skills/liquid-glass-skill/SKILL.md) | skill | visual-components | [haider-nawaz/liquid-glass-skill](https://github.com/haider-nawaz/liquid-glass-skill) |
 | [magic-ui](skills/magic-ui/SKILL.md) | skill | visual-components | [magicuidesign/magicui](https://github.com/magicuidesign/magicui) |
 | [mobile-app-design](skills/mobile-app-design/SKILL.md) | skill | visual-components | [awesome-skills/mobile-app-design](https://github.com/awesome-skills/mobile-app-design) |
@@ -322,10 +321,10 @@ Domain routers — activate when the user asks for a skill by domain. Route to t
 
 | Skill | Type | Category | Upstream |
 |-------|------|----------|----------|
-| [fixing-accessibility](skills/fixing-accessibility/SKILL.md) ★ | package | accessibility-quality | [ibelick/ui-skills](https://github.com/ibelick/ui-skills) |
+| [fixing-accessibility](skills/fixing-accessibility/SKILL.md) ★ | package | accessibility-quality | [ibelick/skills](https://github.com/ibelick/skills) |
 | [accessibility-agents](skills/accessibility-agents/SKILL.md) | package | accessibility-quality | [Community-Access/accessibility-agents](https://github.com/Community-Access/accessibility-agents) |
 | [addyosmani-quality](skills/addyosmani-quality/SKILL.md) | package | accessibility-quality | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) |
-| [baseline-ui](skills/baseline-ui/SKILL.md) | skill | accessibility-quality | [ibelick/ui-skills](https://github.com/ibelick/ui-skills) |
+| [baseline-ui](skills/baseline-ui/SKILL.md) | skill | accessibility-quality | [ibelick/skills](https://github.com/ibelick/skills) |
 | [cloudflare-web-perf](skills/cloudflare-web-perf/SKILL.md) | skill | accessibility-quality | [cloudflare/skills](https://github.com/cloudflare/skills) |
 | [dark-pattern-audit](skills/dark-pattern-audit/SKILL.md) | skill | accessibility-quality | [SidKH/skills](https://github.com/SidKH/skills) |
 | [react-doctor](skills/react-doctor/SKILL.md) | skill | accessibility-quality | [millionco/react-doctor](https://github.com/millionco/react-doctor) |
@@ -474,7 +473,7 @@ Domain routers — activate when the user asks for a skill by domain. Route to t
 | [animate-css-skill](skills/animate-css-skill/SKILL.md) | skill | motion-animation | [msrbuilds/animate-css-skill](https://github.com/msrbuilds/animate-css-skill) |
 | [animate-skill](skills/animate-skill/SKILL.md) | skill | motion-animation | [delphi-ai/animate-skill](https://github.com/delphi-ai/animate-skill) |
 | [css-animation-skill](skills/css-animation-skill/SKILL.md) | skill | motion-animation | [neonwatty/css-animation-skill](https://github.com/neonwatty/css-animation-skill) |
-| [fixing-motion-performance](skills/fixing-motion-performance/SKILL.md) | skill | motion-animation | [ibelick/ui-skills](https://github.com/ibelick/ui-skills) |
+| [fixing-motion-performance](skills/fixing-motion-performance/SKILL.md) | skill | motion-animation | [ibelick/skills](https://github.com/ibelick/skills) |
 | [framer-motion-skills](skills/framer-motion-skills/SKILL.md) | package | motion-animation | [C-Jeril/framer-motion-skills](https://github.com/C-Jeril/framer-motion-skills) |
 | [huashu-art-motion](skills/huashu-art-motion/SKILL.md) | skill | motion-animation | [alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) |
 | [oil-motion](skills/oil-motion/SKILL.md) | skill | motion-animation | [oil-oil/oil-motion](https://github.com/oil-oil/oil-motion) |
