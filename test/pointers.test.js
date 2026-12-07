@@ -301,3 +301,37 @@ describe('catalogue install schema (every stub)', () => {
     assert.deepEqual(v, [], `\n  - ${v.join('\n  - ')}`);
   });
 });
+
+describe('pointer metadata matches stub.yaml (every stub)', () => {
+  const stubs = allStubs().filter(s => s.type !== 'router' && s.upstream);
+
+  for (const stub of stubs) {
+    it(`${stub.name}: das upstream and catalogue link name the stub upstream`, () => {
+      const md = fs.readFileSync(stub.mdPath, 'utf8');
+      const fmEnd = md.indexOf('\n---', 4);
+      assert.ok(fmEnd > 0, `${stub.name}: frontmatter is closed`);
+      const front = md.slice(0, fmEnd);
+      const dasStart = front.indexOf('\ndas:');
+      assert.ok(dasStart > 0, `${stub.name}: frontmatter has a das block`);
+
+      // stub.yaml is the source of truth; the generator only rewrites the install block,
+      // so the das block has to be checked separately or it silently goes stale.
+      const das = front.slice(dasStart);
+      const declared = das.match(/^[ \t]*upstream:[ \t]*"?([^"\n]+?)"?[ \t]*$/m);
+      assert.ok(declared, `${stub.name}: das block declares upstream`);
+      assert.equal(
+        declared[1].replace(/\/$/, ''),
+        stub.upstream.replace(/\/$/, ''),
+        `${stub.name}: das upstream matches stub.yaml`,
+      );
+
+      // Deeper links into the repo (blob/, tree/, raw/) are legitimate, so compare by prefix.
+      const link = md.match(/^> Catalogue stub — [^\n]*?\[[^\]]*\]\(([^)]+)\)/m);
+      assert.ok(link, `${stub.name}: has a catalogue stub link`);
+      assert.ok(
+        link[1].startsWith(stub.upstream.replace(/\/$/, '')),
+        `${stub.name}: link ${link[1]} points into ${stub.upstream}`,
+      );
+    });
+  }
+});

@@ -13,6 +13,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   `ibelick/ui-skills`, which is now a website with no `SKILL.md` files. They point at
   `ibelick/skills`, where the same skills live under `skills/<name>/`.
 - `expo-skills` dropped `expo-skill-feedback`, removed upstream, and picked up `expo-mascot`.
+- The pointers for those four skills name their new upstream in the `das` frontmatter and the
+  "full skill" link. A new `test/pointers.test.js` check keeps both fields in step with `stub.yaml`
+  for every stub, which the generator does not rewrite.
 
 ### Removed
 
