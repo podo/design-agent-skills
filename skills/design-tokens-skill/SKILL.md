@@ -15,7 +15,7 @@ triggers:
   - "token references"
 das:
   type: skill
-  category: visual-components
+  category: figma-code
   upstream: "https://github.com/ilikescience/design-tokens-skill"
   upstream_path: "SKILL.md"
   version: latest

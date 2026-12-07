@@ -12,7 +12,7 @@ triggers:
   - "stitch aesthetics"
 das:
   type: skill
-  category: interaction-polish
+  category: figma-code
   upstream: "https://github.com/google-labs-code/stitch-skills"
   upstream_path: "plugins/stitch-utilities/skills/taste-design/SKILL.md"
   version: latest

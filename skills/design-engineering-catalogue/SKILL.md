@@ -74,6 +74,8 @@ Activate when the user:
 | [`google-fonts-skill`](../google-fonts-skill/SKILL.md) | Google Fonts search with mood tags, pairings, CSS custom properties, Tailwind config, type scales |
 | [`design-tokens-skill`](../design-tokens-skill/SKILL.md) | W3C DTCG token spec: OKLCH, references/aliasing, Terrazzo, Figma exports |
 | [`open-design`](../open-design/SKILL.md) | Local-first Claude Design alternative: app + daemon running design skills and brand design systems on your own agent (an app, not a skill install) |
+| [`social-x-post-card`](../social-x-post-card/SKILL.md) | Single-template X post card: realistic tweet chrome with engagement metrics, for video overlays or shareable images |
+| [`poster-hero`](../poster-hero/SKILL.md) | Single-template vertical poster: 1080×1920 hero image with headline and CTA, for Moments-style shares |
 | [`material-3-skill`](../material-3-skill/SKILL.md) | Material Design 3 / Material You: dynamic color, tonal surfaces, 30+ components (Compose + Flutter) |
 
 ## Mobile & Platform Design
