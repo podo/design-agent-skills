@@ -70,5 +70,5 @@ To install only some of them, run the install command with just those names afte
 ## When NOT to use
 
 - Deep SwiftUI implementation guidance → use `swiftui-patterns` or `swiftui-claude-skills`
-- The full HIG audit with a doctor-style workflow → use `apple-hig-skills` or `hig-doctor`
+- The full HIG audit with a doctor-style workflow → use `apple-hig-skills`
 - Material 3 in depth → use `material-3-skill`

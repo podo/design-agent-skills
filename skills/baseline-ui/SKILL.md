@@ -38,12 +38,12 @@ das:
 
    **Global:**
    ```bash
-   npx skills add ibelick/ui-skills --skill baseline-ui -g -y
+   npx skills add ibelick/skills --skill baseline-ui -g -y
    ```
 
    **Project:**
    ```bash
-   npx skills add ibelick/ui-skills --skill baseline-ui -y
+   npx skills add ibelick/skills --skill baseline-ui -y
    ```
    > **Claude Code:** send a command as a chat message starting with `!` to run it without leaving the conversation.
 

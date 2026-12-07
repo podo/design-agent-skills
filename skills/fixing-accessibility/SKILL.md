@@ -38,12 +38,12 @@ das:
 
    **Global:**
    ```bash
-   npx skills add ibelick/ui-skills --skill fixing-accessibility -g -y
+   npx skills add ibelick/skills --skill fixing-accessibility -g -y
    ```
 
    **Project:**
    ```bash
-   npx skills add ibelick/ui-skills --skill fixing-accessibility -y
+   npx skills add ibelick/skills --skill fixing-accessibility -y
    ```
    > **Claude Code:** send a command as a chat message starting with `!` to run it without leaving the conversation.
 

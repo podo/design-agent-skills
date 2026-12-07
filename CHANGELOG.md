@@ -5,6 +5,23 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [2.14.2] — 2026-12-07
+
+### Fixed
+
+- `baseline-ui`, `fixing-accessibility` and `fixing-motion-performance` no longer install from
+  `ibelick/ui-skills`, which is now a website with no `SKILL.md` files. They point at
+  `ibelick/skills`, where the same skills live under `skills/<name>/`.
+- `expo-skills` dropped `expo-skill-feedback`, removed upstream, and picked up `expo-mascot`.
+
+### Removed
+
+- `hig-doctor` — upstream deleted the `hig-doctor-audit` skill; the audit is now the
+  `npx hig-doctor` CLI and the `hig-mcp` server. `apple-hig-skills` still installs the 14 HIG
+  reference skills the same repository ships.
+
+---
+
 ## [2.14.1] — 2026-11-17
 
 ### Fixed

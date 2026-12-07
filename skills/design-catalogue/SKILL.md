@@ -133,7 +133,6 @@ instead of scrolling the full index below:
 | [`ui-ux-pro-max`](../ui-ux-pro-max/SKILL.md) | 50+ styles, 97 palettes, 9 tech stacks |
 | [`platform-design-skills`](../platform-design-skills/SKILL.md) | HIG, Material 3 and WCAG 2.2 rules, one skill per platform: iOS, iPadOS, macOS, watchOS, visionOS, tvOS, Android, web |
 | [`apple-hig-skills`](../apple-hig-skills/SKILL.md) | Apple HIG: iOS, macOS, visionOS, watchOS, tvOS |
-| [`hig-doctor`](../hig-doctor/SKILL.md) | Diagnose and fix Apple HIG violations |
 | [`swiftui-patterns`](../swiftui-patterns/SKILL.md) | SwiftUI view and component best practices |
 | [`design-tokens-skill`](../design-tokens-skill/SKILL.md) | W3C DTCG token spec: OKLCH, references/aliasing, Terrazzo, Figma exports |
 | [`google-fonts-skill`](../google-fonts-skill/SKILL.md) | Google Fonts search with mood tags, pairings, CSS custom properties, Tailwind config, type scales |
@@ -332,7 +331,6 @@ instead of scrolling the full index below:
 | "review my design plan", "plan design review" | `plan-design-review` |
 | "design system", "build from scratch" | `design-consultation` |
 | "Apple HIG", "iOS design", "visionOS" | `apple-hig-skills` |
-| "HIG compliance", "fix HIG" | `hig-doctor` |
 | "mermaid", "C4 diagram", "draw.io" | `softaworks-agent-toolkit` |
 | "excalidraw" | `excalidraw-diagram` |
 | "isometric", "explainer figure", "illustrate how X works" | `anatomy` |
