@@ -1,0 +1,14 @@
+type: skill
+tier: community
+rank: 3
+category: design-systems
+upstream: https://github.com/thedesignproject/agent-skills
+upstream_path: skills/ai-component-metadata/SKILL.md
+version: latest
+install_default: npx skills add thedesignproject/agent-skills --skill ai-component-metadata
+installed_as: ai-component-metadata
+requires:
+  - "Python 3 for scripts/generate_metadata.py (optional; the manual schema workflow needs none)"
+  - "Component source files to analyse (React/TypeScript or similar)"
+license: MIT
+note: "verified 2026-12-07; single skill out of thedesignproject/agent-skills, installed with --skill so only this directory lands. The repo's agentic-design-systems is a separate stub; different skill names, no directory collision"
