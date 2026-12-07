@@ -5,6 +5,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [2.16.1] — 2026-12-07
+
+### Fixed
+
+- **Release tag** — v2.16.0 was tagged one commit early, so the publish workflow built the 2.15.0 package and npm rejected it with E409. This patch ships the same 168-skill catalogue from the correct commit.
+
 ## [2.16.0] — 2026-12-07
 
 ### Added
