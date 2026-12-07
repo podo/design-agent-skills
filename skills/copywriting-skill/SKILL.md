@@ -17,7 +17,7 @@ triggers:
   - "headline copy"
 das:
   type: skill
-  category: visual-components
+  category: content-design
   upstream: "https://github.com/judicael-s/Copywriting-skill"
   upstream_path: "SKILL.md"
   version: latest

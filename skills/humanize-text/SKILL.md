@@ -16,7 +16,7 @@ triggers:
   - "humanize-text"
 das:
   type: skill
-  category: visual-components
+  category: content-design
   upstream: "https://github.com/gregorymm/humanize-text"
   upstream_path: "skills/humanize-text/SKILL.md"
   version: latest
