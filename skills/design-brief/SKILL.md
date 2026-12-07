@@ -41,12 +41,12 @@ das:
 
    **Global:**
    ```bash
-   npx skills add https://raw.githubusercontent.com/nexu-io/open-design/main/skills/design-brief/SKILL.md -g -y
+   npx skills add https://raw.githubusercontent.com/nexu-io/open-design/de4359c6ee6b4f36f9585b7d6c146e26ccb7f2bf/skills/design-brief/SKILL.md -g -y
    ```
 
    **Project:**
    ```bash
-   npx skills add https://raw.githubusercontent.com/nexu-io/open-design/main/skills/design-brief/SKILL.md -y
+   npx skills add https://raw.githubusercontent.com/nexu-io/open-design/de4359c6ee6b4f36f9585b7d6c146e26ccb7f2bf/skills/design-brief/SKILL.md -y
    ```
    > **Claude Code:** send a command as a chat message starting with `!` to run it without leaving the conversation.
 
