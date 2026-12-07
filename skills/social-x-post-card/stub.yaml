@@ -1,0 +1,13 @@
+type: skill
+tier: experimental
+rank: 3
+category: visual-components
+upstream: https://github.com/nexu-io/open-design
+upstream_path: skills/social-x-post-card/SKILL.md
+version: latest
+install_default: npx skills add https://raw.githubusercontent.com/nexu-io/open-design/de4359c6ee6b4f36f9585b7d6c146e26ccb7f2bf/skills/social-x-post-card/SKILL.md
+installed_as: social-x-post-card
+requires:
+  - the template's example assets and preview harness from nexu-io/open-design; the single SKILL.md ships neither the sample card nor a renderer
+license: Apache-2.0
+note: "verified 2026-12-07; raw-URL install on purpose: nexu-io/open-design is ~3.5 GB, so a repo install never finishes cloning. Companion to the open-design platform stub, which needs the `od` daemon; this is the single-template route for machines without it"

@@ -325,6 +325,11 @@ describe('pointer metadata matches stub.yaml (every stub)', () => {
         `${stub.name}: das upstream matches stub.yaml`,
       );
 
+      const category = das.match(/^[ \t]*category:[ \t]*"?([^"\n]+?)"?[ \t]*$/m);
+      if (stub.category && category) {
+        assert.equal(category[1], stub.category, `${stub.name}: das category matches stub.yaml`);
+      }
+
       // Deeper links into the repo (blob/, tree/, raw/) are legitimate, so compare by prefix.
       const link = md.match(/^> Catalogue stub — [^\n]*?\[[^\]]*\]\(([^)]+)\)/m);
       assert.ok(link, `${stub.name}: has a catalogue stub link`);

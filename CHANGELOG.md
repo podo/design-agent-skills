@@ -5,6 +5,20 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [2.16.0] — 2026-12-07
+
+### Added
+
+- **`social-x-post-card`** — single-template X post card: realistic avatar, handle, post copy
+  and engagement metrics at 1280×720 or 1080×1080, for video overlays and shareable images.
+  Experimental, Apache-2.0, installed from the raw file in `nexu-io/open-design` because the
+  repo is ~3.5 GB and never finishes cloning. The template's example assets stay in that repo.
+- **`poster-hero`** — single-template 1080×1920 vertical poster with a dominant subject,
+  short headline and CTA, for Moments-style shares. Same source, install route and
+  asset caveat as `social-x-post-card`.
+
+Catalogue grows from 166 → 168 skills.
+
 ## [2.15.0] — 2026-12-07
 
 ### Added

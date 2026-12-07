@@ -1,7 +1,7 @@
 # design-agent-skills
 
 A curated catalogue of design skills for Claude Code, Cursor, Codex, OpenCode, and 30+ other AI coding agents.
-166 skills covering UI craft, motion, Figma workflows, accessibility, data viz, presentations, PM tools, content design, and user research.
+168 skills covering UI craft, motion, Figma workflows, accessibility, data viz, presentations, PM tools, content design, and user research.
 Skills install on demand — the catalogue is a lightweight index, not a bulk download.
 
 ## Install
@@ -103,7 +103,7 @@ The catalogue has two tiers:
 
 **Tier 1 — Routing layer** (6 domain catalogues): permanently owned by this repo. `skills update` always pulls the latest routing logic from here, regardless of what else is installed.
 
-**Tier 2 — Implementation pointers** (166 skills): lightweight entries that tell an agent what a skill does and how to fetch the full version. When an agent reads a pointer and needs the real skill, it runs:
+**Tier 2 — Implementation pointers** (168 skills): lightweight entries that tell an agent what a skill does and how to fetch the full version. When an agent reads a pointer and needs the real skill, it runs:
 
 ```bash
 # Global install:
@@ -218,7 +218,7 @@ Skills install from GitHub via `npx skills add`. Upstream repos don't publish ve
 
 **What we do instead:**
 
-- **Tier classification** — `official` (35), `community` (80), `experimental` (57) — experimental excluded by default
+- **Tier classification** — `official` (35), `community` (80), `experimental` (59) — experimental excluded by default
 - **Routing layer** — domain catalogues (Tier 1) are permanently owned here; your update path to them is always intact
 - **`skills update`** — re-fetches each skill from its current source; run regularly to stay current
 
@@ -316,7 +316,9 @@ Domain routers — activate when the user asks for a skill by domain. Route to t
 | [awesome-design-skills](skills/awesome-design-skills/SKILL.md) | package | visual-components | [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) |
 | [dimensional-drawing](skills/dimensional-drawing/SKILL.md) | package | visual-components | [enesozturk/dimensional-drawing](https://github.com/enesozturk/dimensional-drawing) |
 | [mobile-app-ui-design](skills/mobile-app-ui-design/SKILL.md) | skill | visual-components | [ceorkm/mobile-app-ui-design](https://github.com/ceorkm/mobile-app-ui-design) |
+| [poster-hero](skills/poster-hero/SKILL.md) | skill | visual-components | [nexu-io/open-design](https://github.com/nexu-io/open-design) |
 | [sleek-design-mobile-apps](skills/sleek-design-mobile-apps/SKILL.md) | skill | visual-components | [sleekdotdesign/agent-skills](https://github.com/sleekdotdesign/agent-skills) |
+| [social-x-post-card](skills/social-x-post-card/SKILL.md) | skill | visual-components | [nexu-io/open-design](https://github.com/nexu-io/open-design) |
 | [swiftui-patterns](skills/swiftui-patterns/SKILL.md) | skill | visual-components | [Dimillian/Skills](https://github.com/Dimillian/Skills) |
 
 ### Accessibility & Quality

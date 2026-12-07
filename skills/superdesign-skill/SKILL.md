@@ -11,7 +11,7 @@ triggers:
   - "superdesigndev"
 das:
   type: skill
-  category: creative-3d
+  category: design-systems
   upstream: "https://github.com/superdesigndev/superdesign-skill"
   upstream_path: "skills/superdesign/SKILL.md"
   version: latest

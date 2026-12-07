@@ -252,6 +252,8 @@ instead of scrolling the full index below:
 | [`generative-media-skills`](../generative-media-skills/SKILL.md) | AI media via muapi.ai: cinematic video, Nano Banana images, Seedance, product ads, thumbnails (needs muapi account + CLI) |
 | [`scroll-world`](../scroll-world/SKILL.md) | Scroll-scrubbed "fly through the world" landing page from AI-generated scenes (needs funded Higgsfield/Monid account) |
 | [`open-design`](../open-design/SKILL.md) | Local-first Claude Design alternative: app + daemon running design skills and brand design systems on your own agent (an app, not a skill install) |
+| [`social-x-post-card`](../social-x-post-card/SKILL.md) | Single-template X post card: realistic tweet chrome with engagement metrics, for video overlays or shareable images |
+| [`poster-hero`](../poster-hero/SKILL.md) | Single-template vertical poster: 1080×1920 hero image with headline and CTA, for Moments-style shares |
 | [`superdesign-skill`](../superdesign-skill/SKILL.md) | Hosted infinite-canvas design agent for UI, decks and graphics; branchable drafts (needs @superdesign/cli + account) |
 
 ### Presentations
@@ -403,6 +405,8 @@ instead of scrolling the full index below:
 | "Midjourney workflow", "Kling", "Veo3", "Flux Kontext" | `generative-media-skills` |
 | "infinite canvas design", "SuperDesign" | `superdesign-skill` |
 | "open-design platform", "local Claude Design alternative" | `open-design` |
+| "X post card", "social post card", "tweet card" | `social-x-post-card` |
+| "poster hero", "vertical poster", "moments share image" | `poster-hero` |
 | "Triple Diamond PM", "Foundation Sprint", "Design Sprint method" | `pm-skills` |
 | "MJML", "HTML email", "Outlook-safe email" | `email-html-mjml` |
 | "terminal UI", "TUI", "Bubble Tea", "Ratatui", "Textual" | `tui-design-skill` |

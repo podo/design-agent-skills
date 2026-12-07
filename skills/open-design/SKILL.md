@@ -12,7 +12,7 @@ triggers:
   - "local Claude Design alternative"
   - "open-source Claude Design"
 das:
-  category: creative-3d
+  category: design-systems
   upstream: "https://github.com/nexu-io/open-design"
   version: latest
   install: false
