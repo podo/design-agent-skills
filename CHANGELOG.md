@@ -5,6 +5,19 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [2.15.0] — 2026-12-07
+
+### Added
+
+- **`ai-component-metadata`** — per-component metadata for agents: props, variants, states, use
+  cases and anti-patterns, with a schema template and a Python extractor. Community,
+  `thedesignproject/agent-skills` (issue #30).
+- **`logo-to-stickers`** — logo or brand mark to a consistent die-cut sticker set; needs an
+  image-generation host that returns transparency. Experimental, `huyanxius/logo-to-stickers`
+  (issue #21).
+
+Catalogue grows from 164 → 166 skills.
+
 ## [2.14.2] — 2026-12-07
 
 ### Fixed

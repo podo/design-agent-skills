@@ -1,0 +1,12 @@
+type: skill
+tier: experimental
+rank: 3
+category: design-systems
+upstream: https://github.com/huyanxius/logo-to-stickers
+version: latest
+install_default: npx skills add huyanxius/logo-to-stickers --skill logo-to-stickers
+installed_as: logo-to-stickers
+requires:
+  - "An image-generation host that accepts reference images and returns real transparency (Codex built-in image generation, or another agent's configured generator)"
+license: MIT
+note: "verified 2026-12-07; six stars and no release cadence, so tier experimental. The repo is the skill itself (SKILL.md plus references/ prompt recipes); the skill ships no model or API key"
